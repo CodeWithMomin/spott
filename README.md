@@ -2,6 +2,13 @@ This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-
 
 ## Getting Started
 
+onboarding 
+https://mobbin.com/screens/50f45b84-e9df-4a95-af1c-157c55a921f5?utm_source=copy_link&utm_medium=link&utm_campaign=screen_sharing
+
+
+searchbar 
+https://mobbin.com/screens/9e15cc8e-ed16-423d-992b-012d455f1916?utm_source=copy_link&utm_medium=link&utm_campaign=screen_sharing
+
 First, run the development server:
 
 ```bash
